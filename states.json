@@ -1,6 +1,6 @@
 {
-  "updated_full": "Sun 29 Nov 2026 15:45 GST",
-  "updated_epoch": 1795952737,
+  "updated_full": "Sun 29 Nov 2026 16:54 GST",
+  "updated_epoch": 1795956884,
   "order": [
     "eurusd",
     "gold",
@@ -8,6 +8,7 @@
     "usdjpy",
     "eurjpy",
     "usdchf",
+    "usdcad",
     "audusd",
     "wti"
   ],
@@ -60,8 +61,8 @@
       ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "15:29:22",
-      "updated_full": "Sun 29 Nov 2026 15:29 GST",
+      "updated": "16:53:42",
+      "updated_full": "Sun 29 Nov 2026 16:53 GST",
       "price": 1.0939,
       "bias": "Bearish",
       "confidence": 77,
@@ -174,8 +175,8 @@
         "atr_daily": 116.83
       },
       "timeframe": "Daily \u00b7 Trend + Re-Fire",
-      "updated": "15:29:26",
-      "updated_full": "Sun 29 Nov 2026 15:29 GST",
+      "updated": "16:53:47",
+      "updated_full": "Sun 29 Nov 2026 16:53 GST",
       "price": 3668.5,
       "bias": "Bearish",
       "confidence": 74,
@@ -288,8 +289,8 @@
       ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "15:29:29",
-      "updated_full": "Sun 29 Nov 2026 15:29 GST",
+      "updated": "16:53:54",
+      "updated_full": "Sun 29 Nov 2026 16:53 GST",
       "price": 1.3099,
       "bias": "Neutral",
       "confidence": 48,
@@ -402,8 +403,8 @@
       ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "15:29:31",
-      "updated_full": "Sun 29 Nov 2026 15:29 GST",
+      "updated": "16:53:59",
+      "updated_full": "Sun 29 Nov 2026 16:53 GST",
       "price": 159.515,
       "bias": "Bullish",
       "confidence": 77,
@@ -499,8 +500,8 @@
       "patterns": [],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "15:29:34",
-      "updated_full": "Sun 29 Nov 2026 15:29 GST",
+      "updated": "16:54:04",
+      "updated_full": "Sun 29 Nov 2026 16:54 GST",
       "price": 174.4,
       "bias": "Neutral",
       "confidence": 48,
@@ -605,8 +606,8 @@
       ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "15:29:36",
-      "updated_full": "Sun 29 Nov 2026 15:29 GST",
+      "updated": "16:54:12",
+      "updated_full": "Sun 29 Nov 2026 16:54 GST",
       "price": 0.8357,
       "bias": "Bearish",
       "confidence": 39,
@@ -679,6 +680,120 @@
       },
       "source": "Yahoo CHF=X (USD/CHF, free feed)"
     },
+    "usdcad": {
+      "inst": "usdcad",
+      "name": "USD/CAD",
+      "parked": false,
+      "macro_only": true,
+      "unit": "pips",
+      "dp": 5,
+      "pip_mult": 10000,
+      "pip_value": 0.1,
+      "box": [
+        1.4,
+        1.43
+      ],
+      "setup": {
+        "trend": "down",
+        "ema8": 1.42445,
+        "dist_ema8_pips": 3.5,
+        "waiting": "4H downtrend, but the Daily bias isn't down yet \u2014 stand aside until they agree.",
+        "plan": null
+      },
+      "patterns": [
+        {
+          "name": "Spinning top",
+          "dir": "neutral",
+          "tier": "noise",
+          "at_level": false,
+          "with_trend": false,
+          "note": "A pattern with no level is just a candle. Ignore it."
+        },
+        {
+          "name": "Inside bar",
+          "dir": "neutral",
+          "tier": "noise",
+          "at_level": false,
+          "with_trend": false,
+          "note": "A pattern with no level is just a candle. Ignore it."
+        }
+      ],
+      "strategy": null,
+      "timeframe": "4H entry \u00b7 Daily bias",
+      "updated": "16:54:20",
+      "updated_full": "Sun 29 Nov 2026 16:54 GST",
+      "price": 1.4248,
+      "bias": "Bearish",
+      "confidence": 49,
+      "confidence_why": "Daily bias is fighting the 4H, momentum with the trend",
+      "analysis": "USD/CAD is leaning down on the 4-hour, 49% conviction. But the Daily bias is against it \u2014 no trade until they line up. Volatility is quiet \u2014 coiled and choppy. Nearest structure: ceiling (52.0 pips away). A firm dollar (+0.35% DXY) is a headwind to the read.",
+      "watch": "4H downtrend, but the Daily bias isn't down yet \u2014 stand aside until they agree. (levels provisional \u2014 confirm on the chart)",
+      "tf4": {
+        "ema8": 1.42445,
+        "ema21": 1.42565,
+        "ema55": 1.42649,
+        "rsi": 44.39008,
+        "atr": 0.00264,
+        "trend": "BEARISH"
+      },
+      "daily": {
+        "ema8": 1.42657,
+        "ema21": 1.4222,
+        "ema55": 1.41417,
+        "trend": "BULLISH"
+      },
+      "atr_pips": 26.4,
+      "levels": [
+        {
+          "name": "ceiling",
+          "price": 1.43,
+          "dist_pips": -52.0
+        },
+        {
+          "name": "floor",
+          "price": 1.41,
+          "dist_pips": 148.0
+        },
+        {
+          "name": "hard_floor",
+          "price": 1.4,
+          "dist_pips": 248.0
+        }
+      ],
+      "nearest": {
+        "name": "ceiling",
+        "price": 1.43,
+        "dist_pips": -52.0
+      },
+      "box_pos": 0.827,
+      "regime": "CHOPPY",
+      "gate": {
+        "open": false,
+        "trigger": false,
+        "direction_aligned": false,
+        "regime_ok": false
+      },
+      "verdict": "NO TRADE \u2014 PATIENCE",
+      "desks": {
+        "chartist": {
+          "status": "hold",
+          "read": "4H bearish (8/21/55 stack), price above the 8-EMA; choppy. RSI 44.4. Daily bias disagrees. Nearest level 1.43 (-52.0 pips). No trigger at a level yet."
+        },
+        "quant": {
+          "status": "hold",
+          "read": "Volatility dead/coiling (4H ATR ~26 pips). No edge in a low-vol mid-range \u2014 size would be minimum."
+        },
+        "risk": {
+          "status": "go",
+          "read": "Gate CLOSED. Nothing fits the 1% rule right now \u2014 the veto holds, capital protected."
+        },
+        "trade": {
+          "status": "idle",
+          "read": "On standby until a level and a clean trigger appear together."
+        }
+      },
+      "source": "Yahoo CAD=X (USD/CAD, free feed)"
+    },
     "audusd": {
       "inst": "audusd",
       "name": "AUD/USD",
@@ -711,8 +826,8 @@
       ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "15:45:30",
-      "updated_full": "Sun 29 Nov 2026 15:45 GST",
+      "updated": "16:54:24",
+      "updated_full": "Sun 29 Nov 2026 16:54 GST",
       "price": 0.6651,
       "bias": "Neutral",
       "confidence": 48,
@@ -808,8 +923,8 @@
       "patterns": [],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "15:45:33",
-      "updated_full": "Sun 29 Nov 2026 15:45 GST",
+      "updated": "16:54:31",
+      "updated_full": "Sun 29 Nov 2026 16:54 GST",
       "price": 83.08,
       "bias": "Neutral",
       "confidence": 48,
@@ -919,6 +1034,17 @@
       "note": "Downtrend, momentum already down \u2014 wait for the NEXT fresh re-fire cross."
     },
     {
+      "key": "usdcad",
+      "market": "USD/CAD",
+      "unit": "pips",
+      "confidence": 49,
+      "bias": "Bearish",
+      "provisional": true,
+      "tier": "forming",
+      "dir": "short",
+      "note": "4H downtrend, but the Daily bias isn't down yet \u2014 stand aside until they agree."
+    },
+    {
       "key": "usdchf",
       "market": "USD/CHF",
       "unit": "pips",
@@ -931,7 +1057,7 @@
     }
   ],
   "context": {
-    "updated_full": "Sun 29 Nov 2026 15:29 GST",
+    "updated_full": "Sun 29 Nov 2026 16:53 GST",
     "gauges": {
       "dxy": {
         "name": "US Dollar Index (DXY)",
@@ -978,7 +1104,7 @@
         "ccy": "JPY",
         "impact": "High",
         "when_gst": "Mon 05:05",
-        "mins_to": 799,
+        "mins_to": 730,
         "forecast": "",
         "previous": ""
       },
@@ -987,7 +1113,7 @@
         "ccy": "EUR",
         "impact": "Medium",
         "when_gst": "Mon 11:29",
-        "mins_to": 1183,
+        "mins_to": 1114,
         "forecast": "-0.3%",
         "previous": "-0.2%"
       },
@@ -996,7 +1122,7 @@
         "ccy": "CAD",
         "impact": "High",
         "when_gst": "Mon 17:30",
-        "mins_to": 1544,
+        "mins_to": 1475,
         "forecast": "-0.1%",
         "previous": "0.0%"
       },
@@ -1005,7 +1131,7 @@
         "ccy": "EUR",
         "impact": "Medium",
         "when_gst": "Mon 18:30",
-        "mins_to": 1604,
+        "mins_to": 1535,
         "forecast": "",
         "previous": ""
       },
@@ -1014,7 +1140,7 @@
         "ccy": "EUR",
         "impact": "Medium",
         "when_gst": "Mon 20:30",
-        "mins_to": 1724,
+        "mins_to": 1655,
         "forecast": "",
         "previous": ""
       },
@@ -1023,7 +1149,7 @@
         "ccy": "AUD",
         "impact": "High",
         "when_gst": "Tue 12:15",
-        "mins_to": 2669,
+        "mins_to": 2600,
         "forecast": "",
         "previous": ""
       },
@@ -1032,7 +1158,7 @@
         "ccy": "EUR",
         "impact": "Medium",
         "when_gst": "Tue 14:00",
-        "mins_to": 2774,
+        "mins_to": 2705,
         "forecast": "2.6%",
         "previous": "2.5%"
       },
@@ -1041,7 +1167,7 @@
         "ccy": "EUR",
         "impact": "Medium",
         "when_gst": "Tue 14:00",
-        "mins_to": 2774,
+        "mins_to": 2705,
         "forecast": "3.8%",
         "previous": "4.0%"
       }
@@ -1128,7 +1254,7 @@
         "market": "USD/JPY"
       }
     ],
-    "updated_full": "Sun 29 Nov 2026 15:45 GST",
+    "updated_full": "Sun 29 Nov 2026 16:54 GST",
     "sources": "ForexFactory calendar \u00b7 Yahoo Finance headlines (free feeds)"
   }
 }
