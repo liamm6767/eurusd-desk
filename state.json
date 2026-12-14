@@ -13,34 +13,43 @@
   ],
   "setup": {
     "trend": "down",
-    "ema8": 1.0785,
-    "dist_ema8_pips": -22.0,
+    "ema8": 1.07855,
+    "dist_ema8_pips": -20.5,
     "waiting": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short.",
     "plan": null
   },
-  "patterns": [],
+  "patterns": [
+    {
+      "name": "Spinning top",
+      "dir": "neutral",
+      "tier": "noise",
+      "at_level": false,
+      "with_trend": false,
+      "note": "A pattern with no level is just a candle. Ignore it."
+    }
+  ],
   "strategy": null,
   "timeframe": "4H entry \u00b7 Daily bias",
-  "updated": "14:38:09",
-  "updated_full": "Mon 14 Dec 2026 14:38 GST",
-  "price": 1.0763,
+  "updated": "14:58:34",
+  "updated_full": "Mon 14 Dec 2026 14:58 GST",
+  "price": 1.0765,
   "bias": "Bearish",
-  "confidence": 94,
+  "confidence": 89,
   "confidence_why": "4H and Daily agree, momentum with the trend, volatility is expanding",
-  "analysis": "EUR/USD is leaning down on the 4-hour, 94% conviction. The Daily bias agrees. Volatility is expanding \u2014 the market's running. Nearest structure: hard floor (587.0 pips away). A firm dollar (+0.21% DXY) is a tailwind for the read.",
+  "analysis": "EUR/USD is leaning down on the 4-hour, 89% conviction. The Daily bias agrees. Volatility is expanding \u2014 the market's running. Nearest structure: hard floor (585.0 pips away). A firm dollar (+0.20% DXY) is a tailwind for the read.",
   "watch": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short.",
   "tf4": {
-    "ema8": 1.0785,
-    "ema21": 1.08107,
-    "ema55": 1.0847,
-    "rsi": 34.69734,
+    "ema8": 1.07855,
+    "ema21": 1.08109,
+    "ema55": 1.08471,
+    "rsi": 35.1154,
     "atr": 0.00272,
     "trend": "BEARISH"
   },
   "daily": {
-    "ema8": 1.08314,
-    "ema21": 1.09127,
-    "ema55": 1.10787,
+    "ema8": 1.08319,
+    "ema21": 1.09129,
+    "ema55": 1.10788,
     "trend": "BEARISH"
   },
   "atr_pips": 27.2,
@@ -48,25 +57,25 @@
     {
       "name": "ceiling",
       "price": 1.145,
-      "dist_pips": -687.0
+      "dist_pips": -685.0
     },
     {
       "name": "floor",
       "price": 1.14,
-      "dist_pips": -637.0
+      "dist_pips": -635.0
     },
     {
       "name": "hard_floor",
       "price": 1.135,
-      "dist_pips": -587.0
+      "dist_pips": -585.0
     }
   ],
   "nearest": {
     "name": "hard_floor",
     "price": 1.135,
-    "dist_pips": -587.0
+    "dist_pips": -585.0
   },
-  "box_pos": -5.87,
+  "box_pos": -5.85,
   "regime": "RUNNING",
   "gate": {
     "open": false,
@@ -78,7 +87,7 @@
   "desks": {
     "chartist": {
       "status": "hold",
-      "read": "4H bearish (8/21/55 stack), price under the 8-EMA; running. RSI 34.7. Daily bias agrees. Nearest level 1.135 (-587.0 pips). No trigger at a level yet."
+      "read": "4H bearish (8/21/55 stack), price under the 8-EMA; running. RSI 35.1. Daily bias agrees. Nearest level 1.135 (-585.0 pips). No trigger at a level yet."
     },
     "quant": {
       "status": "hold",
