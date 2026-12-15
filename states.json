@@ -1,6 +1,6 @@
 {
-  "updated_full": "Tue 15 Dec 2026 21:51 GST",
-  "updated_epoch": 1797357102,
+  "updated_full": "Tue 15 Dec 2026 22:12 GST",
+  "updated_epoch": 1797358332,
   "order": [
     "eurusd",
     "gold",
@@ -28,76 +28,85 @@
       ],
       "setup": {
         "trend": "down",
-        "ema8": 1.07546,
-        "dist_ema8_pips": 17.4,
+        "ema8": 1.07564,
+        "dist_ema8_pips": 24.6,
         "waiting": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short.",
         "plan": null
       },
-      "patterns": [],
+      "patterns": [
+        {
+          "name": "Momentum candle",
+          "dir": "bullish",
+          "tier": "noise",
+          "at_level": false,
+          "with_trend": false,
+          "note": "A pattern with no level is just a candle. Ignore it."
+        }
+      ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "21:51:21",
-      "updated_full": "Tue 15 Dec 2026 21:51 GST",
-      "price": 1.0772,
+      "updated": "22:11:50",
+      "updated_full": "Tue 15 Dec 2026 22:11 GST",
+      "price": 1.0781,
       "bias": "Bearish",
-      "confidence": 67,
-      "confidence_why": "4H and Daily agree",
-      "analysis": "EUR/USD is leaning down on the 4-hour, 67% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: hard floor (578.0 pips away). A soft dollar (-0.17% DXY) is a headwind to the read.",
+      "confidence": 79,
+      "confidence_why": "4H and Daily agree, volatility is expanding",
+      "analysis": "EUR/USD is leaning down on the 4-hour, 79% conviction. The Daily bias agrees. Volatility is expanding \u2014 the market's running. Nearest structure: hard floor (569.0 pips away). A soft dollar (-0.22% DXY) is a headwind to the read.",
       "watch": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short.",
       "tf4": {
-        "ema8": 1.07546,
-        "ema21": 1.07768,
-        "ema55": 1.08216,
-        "rsi": 45.48222,
-        "atr": 0.00232,
+        "ema8": 1.07564,
+        "ema21": 1.07775,
+        "ema55": 1.08218,
+        "rsi": 48.01714,
+        "atr": 0.00237,
         "trend": "BEARISH"
       },
       "daily": {
-        "ema8": 1.08221,
-        "ema21": 1.09017,
-        "ema55": 1.10685,
+        "ema8": 1.08239,
+        "ema21": 1.09025,
+        "ema55": 1.10688,
         "trend": "BEARISH"
       },
-      "atr_pips": 23.2,
+      "atr_pips": 23.7,
       "levels": [
         {
           "name": "ceiling",
           "price": 1.145,
-          "dist_pips": -678.0
+          "dist_pips": -669.0
         },
         {
           "name": "floor",
           "price": 1.14,
-          "dist_pips": -628.0
+          "dist_pips": -619.0
         },
         {
           "name": "hard_floor",
           "price": 1.135,
-          "dist_pips": -578.0
+          "dist_pips": -569.0
         }
       ],
       "nearest": {
         "name": "hard_floor",
         "price": 1.135,
-        "dist_pips": -578.0
+        "dist_pips": -569.0
       },
-      "box_pos": -5.78,
-      "regime": "CHOPPY",
+      "box_pos": -5.69,
+      "regime": "RUNNING",
       "gate": {
         "open": false,
         "trigger": false,
         "direction_aligned": true,
-        "regime_ok": false
+        "regime_ok": true
       },
       "verdict": "NO TRADE \u2014 PATIENCE",
       "desks": {
         "chartist": {
           "status": "hold",
-          "read": "4H bearish (8/21/55 stack), price above the 8-EMA; choppy. RSI 45.5. Daily bias agrees. Nearest level 1.135 (-578.0 pips). No trigger at a level yet."
+          "read": "4H bearish (8/21/55 stack), price above the 8-EMA; running. RSI 48.0. Daily bias agrees. Nearest level 1.135 (-569.0 pips). No trigger at a level yet."
         },
         "quant": {
           "status": "hold",
-          "read": "Volatility dead/coiling (4H ATR ~23 pips). No edge in a low-vol mid-range \u2014 size would be minimum."
+          "read": "Volatility expanding (4H ATR ~24 pips). No edge in a low-vol mid-range \u2014 size would be minimum."
         },
         "risk": {
           "status": "go",
@@ -125,20 +134,12 @@
       ],
       "setup": {
         "trend": "down",
-        "ema8": 3718.68,
-        "dist_ema8_pips": 9.8,
+        "ema8": 3722.17,
+        "dist_ema8_pips": 22.0,
         "waiting": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short.",
         "plan": null
       },
       "patterns": [
-        {
-          "name": "Inside bar",
-          "dir": "neutral",
-          "tier": "noise",
-          "at_level": false,
-          "with_trend": false,
-          "note": "A pattern with no level is just a candle. Ignore it."
-        },
         {
           "name": "Morning star",
           "dir": "bullish",
@@ -151,59 +152,59 @@
       "strategy": {
         "name": "Trend + Re-Fire (Daily \u00b7 proven 25yr)",
         "trend": "BEARISH",
-        "macd_hist": 18.872,
+        "macd_hist": 19.874,
         "live": false,
         "signal": "Downtrend (below the 200-EMA) but momentum is up \u2014 wait for the MACD to cross back down.",
         "plan": null,
-        "atr_daily": 109.67
+        "atr_daily": 110.54
       },
       "timeframe": "Daily \u00b7 Trend + Re-Fire",
-      "updated": "21:51:23",
-      "updated_full": "Tue 15 Dec 2026 21:51 GST",
-      "price": 3728.5,
+      "updated": "22:11:52",
+      "updated_full": "Tue 15 Dec 2026 22:11 GST",
+      "price": 3744.2,
       "bias": "Bearish",
       "confidence": 62,
       "confidence_why": "daily 200-EMA down, waiting for the cross",
-      "analysis": "Gold \u00b7 XAU/USD is below the 200-EMA on the daily \u2014 the tide. Downtrend (below the 200-EMA) but momentum is up \u2014 wait for the MACD to cross back down. ~165 pts at risk.",
+      "analysis": "Gold \u00b7 XAU/USD is below the 200-EMA on the daily \u2014 the tide. Downtrend (below the 200-EMA) but momentum is up \u2014 wait for the MACD to cross back down. ~166 pts at risk.",
       "watch": "Downtrend (below the 200-EMA) but momentum is up \u2014 wait for the MACD to cross back down.",
       "tf4": {
-        "ema8": 3718.68,
-        "ema21": 3728.25,
-        "ema55": 3735.98,
-        "rsi": 49.18,
-        "atr": 36.64,
+        "ema8": 3722.17,
+        "ema21": 3729.68,
+        "ema55": 3736.54,
+        "rsi": 52.2,
+        "atr": 37.8,
         "trend": "BEARISH"
       },
       "daily": {
-        "ema8": 3734.91,
-        "ema21": 3763.97,
-        "ema55": 3918.55,
+        "ema8": 3738.4,
+        "ema21": 3765.4,
+        "ema55": 3919.11,
         "trend": "BEARISH"
       },
-      "atr_pips": 36.6,
+      "atr_pips": 37.8,
       "levels": [
         {
           "name": "ceiling",
           "price": 4300.0,
-          "dist_pips": -571.5
+          "dist_pips": -555.8
         },
         {
           "name": "floor",
           "price": 4100.0,
-          "dist_pips": -371.5
+          "dist_pips": -355.8
         },
         {
           "name": "hard_floor",
           "price": 4000.0,
-          "dist_pips": -271.5
+          "dist_pips": -255.8
         }
       ],
       "nearest": {
         "name": "hard_floor",
         "price": 4000.0,
-        "dist_pips": -271.5
+        "dist_pips": -255.8
       },
-      "box_pos": -0.905,
+      "box_pos": -0.853,
       "regime": "CHOPPY",
       "gate": {
         "open": false,
@@ -215,11 +216,11 @@
       "desks": {
         "chartist": {
           "status": "hold",
-          "read": "4H bearish (8/21/55 stack), price above the 8-EMA; choppy. RSI 49.2. Daily bias agrees. Nearest level 4000.0 (-271.5 pts). No trigger at a level yet."
+          "read": "4H bearish (8/21/55 stack), price above the 8-EMA; choppy. RSI 52.2. Daily bias agrees. Nearest level 4000.0 (-255.8 pts). No trigger at a level yet."
         },
         "quant": {
           "status": "hold",
-          "read": "Volatility dead/coiling (4H ATR ~37 pts). No edge in a low-vol mid-range \u2014 size would be minimum."
+          "read": "Volatility dead/coiling (4H ATR ~38 pts). No edge in a low-vol mid-range \u2014 size would be minimum."
         },
         "risk": {
           "status": "go",
@@ -247,15 +248,15 @@
       ],
       "setup": {
         "trend": "down",
-        "ema8": 1.28502,
-        "dist_ema8_pips": 0.8,
+        "ema8": 1.28529,
+        "dist_ema8_pips": 11.1,
         "waiting": "",
         "plan": {
           "dir": "short",
-          "entry": 1.2851,
-          "stop": 1.28921,
-          "target1": 1.28099,
-          "risk_pips": 41.1,
+          "entry": 1.2864,
+          "stop": 1.29064,
+          "target1": 1.28216,
+          "risk_pips": 42.4,
           "rr": 1.0,
           "then": "trail the rest with the 3xATR chandelier"
         }
@@ -263,52 +264,52 @@
       "patterns": [],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "21:51:25",
-      "updated_full": "Tue 15 Dec 2026 21:51 GST",
-      "price": 1.2851,
+      "updated": "22:11:54",
+      "updated_full": "Tue 15 Dec 2026 22:11 GST",
+      "price": 1.2864,
       "bias": "Bearish",
-      "confidence": 94,
+      "confidence": 89,
       "confidence_why": "4H and Daily agree, momentum with the trend, volatility is expanding",
-      "analysis": "GBP/USD is leaning down on the 4-hour, 94% conviction. The Daily bias agrees. Volatility is expanding \u2014 the market's running. Nearest structure: hard floor (349.0 pips away). A soft dollar (-0.17% DXY) is a headwind to the read.",
-      "watch": "SETUP LIVE \u2014 short at 1.2851, stop 1.28921, target 1.28099. Wait for the candle to close. (levels provisional \u2014 confirm on the chart)",
+      "analysis": "GBP/USD is leaning down on the 4-hour, 89% conviction. The Daily bias agrees. Volatility is expanding \u2014 the market's running. Nearest structure: hard floor (336.0 pips away). A soft dollar (-0.22% DXY) is a headwind to the read.",
+      "watch": "SETUP LIVE \u2014 short at 1.2864, stop 1.29064, target 1.28216. Wait for the candle to close. (levels provisional \u2014 confirm on the chart)",
       "tf4": {
-        "ema8": 1.28502,
-        "ema21": 1.28906,
-        "ema55": 1.29528,
-        "rsi": 34.41327,
-        "atr": 0.00274,
+        "ema8": 1.28529,
+        "ema21": 1.28917,
+        "ema55": 1.29532,
+        "rsi": 38.45569,
+        "atr": 0.00282,
         "trend": "BEARISH"
       },
       "daily": {
-        "ema8": 1.2954,
-        "ema21": 1.30473,
-        "ema55": 1.31824,
+        "ema8": 1.29567,
+        "ema21": 1.30484,
+        "ema55": 1.31829,
         "trend": "BEARISH"
       },
-      "atr_pips": 27.4,
+      "atr_pips": 28.2,
       "levels": [
         {
           "name": "ceiling",
           "price": 1.35,
-          "dist_pips": -649.0
+          "dist_pips": -636.0
         },
         {
           "name": "floor",
           "price": 1.33,
-          "dist_pips": -449.0
+          "dist_pips": -436.0
         },
         {
           "name": "hard_floor",
           "price": 1.32,
-          "dist_pips": -349.0
+          "dist_pips": -336.0
         }
       ],
       "nearest": {
         "name": "hard_floor",
         "price": 1.32,
-        "dist_pips": -349.0
+        "dist_pips": -336.0
       },
-      "box_pos": -1.163,
+      "box_pos": -1.12,
       "regime": "RUNNING",
       "gate": {
         "open": false,
@@ -320,11 +321,11 @@
       "desks": {
         "chartist": {
           "status": "hold",
-          "read": "4H bearish (8/21/55 stack), price above the 8-EMA; running. RSI 34.4. Daily bias agrees. Nearest level 1.32 (-349.0 pips). No trigger at a level yet."
+          "read": "4H bearish (8/21/55 stack), price above the 8-EMA; running. RSI 38.5. Daily bias agrees. Nearest level 1.32 (-336.0 pips). No trigger at a level yet."
         },
         "quant": {
           "status": "hold",
-          "read": "Volatility expanding (4H ATR ~27 pips). No edge in a low-vol mid-range \u2014 size would be minimum."
+          "read": "Volatility expanding (4H ATR ~28 pips). No edge in a low-vol mid-range \u2014 size would be minimum."
         },
         "risk": {
           "status": "go",
@@ -352,15 +353,15 @@
       ],
       "setup": {
         "trend": "up",
-        "ema8": 161.814,
-        "dist_ema8_pips": -3.6,
+        "ema8": 161.812,
+        "dist_ema8_pips": -4.2,
         "waiting": "",
         "plan": {
           "dir": "long",
-          "entry": 161.778,
-          "stop": 161.355,
-          "target1": 162.201,
-          "risk_pips": 42.3,
+          "entry": 161.77,
+          "stop": 161.343,
+          "target1": 162.197,
+          "risk_pips": 42.7,
           "rr": 1.0,
           "then": "trail the rest with the 3xATR chandelier"
         }
@@ -377,52 +378,52 @@
       ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "21:51:28",
-      "updated_full": "Tue 15 Dec 2026 21:51 GST",
-      "price": 161.778,
+      "updated": "22:11:56",
+      "updated_full": "Tue 15 Dec 2026 22:11 GST",
+      "price": 161.77,
       "bias": "Bullish",
       "confidence": 77,
       "confidence_why": "4H and Daily agree, momentum with the trend",
-      "analysis": "USD/JPY is pushing up on the 4-hour, 77% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: floor (177.8 pips away). A soft dollar (-0.17% DXY) is a headwind to the read.",
-      "watch": "SETUP LIVE \u2014 long at 161.778, stop 161.355, target 162.201. Wait for the candle to close. (levels provisional \u2014 confirm on the chart)",
+      "analysis": "USD/JPY is pushing up on the 4-hour, 77% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: floor (177.0 pips away). A soft dollar (-0.22% DXY) is a headwind to the read.",
+      "watch": "SETUP LIVE \u2014 long at 161.77, stop 161.343, target 162.197. Wait for the candle to close. (levels provisional \u2014 confirm on the chart)",
       "tf4": {
-        "ema8": 161.814,
-        "ema21": 161.605,
+        "ema8": 161.812,
+        "ema21": 161.604,
         "ema55": 161.112,
-        "rsi": 59.397,
-        "atr": 0.282,
+        "rsi": 59.09,
+        "atr": 0.285,
         "trend": "BULLISH"
       },
       "daily": {
-        "ema8": 161.099,
-        "ema21": 160.295,
+        "ema8": 161.097,
+        "ema21": 160.294,
         "ema55": 159.331,
         "trend": "BULLISH"
       },
-      "atr_pips": 28.2,
+      "atr_pips": 28.5,
       "levels": [
         {
           "name": "ceiling",
           "price": 165.0,
-          "dist_pips": -322.2
+          "dist_pips": -323.0
         },
         {
           "name": "floor",
           "price": 160.0,
-          "dist_pips": 177.8
+          "dist_pips": 177.0
         },
         {
           "name": "hard_floor",
           "price": 158.0,
-          "dist_pips": 377.8
+          "dist_pips": 377.0
         }
       ],
       "nearest": {
         "name": "floor",
         "price": 160.0,
-        "dist_pips": 177.8
+        "dist_pips": 177.0
       },
-      "box_pos": 0.54,
+      "box_pos": 0.539,
       "regime": "CHOPPY",
       "gate": {
         "open": false,
@@ -434,7 +435,7 @@
       "desks": {
         "chartist": {
           "status": "hold",
-          "read": "4H bullish (8/21/55 stack), price under the 8-EMA; choppy. RSI 59.4. Daily bias agrees. Nearest level 160.0 (177.8 pips). No trigger at a level yet."
+          "read": "4H bullish (8/21/55 stack), price under the 8-EMA; choppy. RSI 59.1. Daily bias agrees. Nearest level 160.0 (177.0 pips). No trigger at a level yet."
         },
         "quant": {
           "status": "hold",
@@ -466,60 +467,60 @@
       ],
       "setup": {
         "trend": "down",
-        "ema8": 173.975,
-        "dist_ema8_pips": 24.0,
+        "ema8": 174.003,
+        "dist_ema8_pips": 33.8,
         "waiting": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short.",
         "plan": null
       },
       "patterns": [],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "21:51:29",
-      "updated_full": "Tue 15 Dec 2026 21:51 GST",
-      "price": 174.215,
+      "updated": "22:11:58",
+      "updated_full": "Tue 15 Dec 2026 22:11 GST",
+      "price": 174.341,
       "bias": "Bearish",
       "confidence": 67,
       "confidence_why": "4H and Daily agree",
-      "analysis": "EUR/JPY is leaning down on the 4-hour, 67% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: hard floor (778.5 pips away). A soft dollar (-0.17% DXY) is a headwind to the read.",
+      "analysis": "EUR/JPY is leaning down on the 4-hour, 67% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: hard floor (765.9 pips away). A soft dollar (-0.22% DXY) is a headwind to the read.",
       "watch": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short. (levels provisional \u2014 confirm on the chart)",
       "tf4": {
-        "ema8": 173.975,
-        "ema21": 174.105,
-        "ema55": 174.293,
-        "rsi": 51.53,
-        "atr": 0.386,
+        "ema8": 174.003,
+        "ema21": 174.116,
+        "ema55": 174.297,
+        "rsi": 54.32,
+        "atr": 0.39,
         "trend": "BEARISH"
       },
       "daily": {
-        "ema8": 174.32,
-        "ema21": 174.723,
-        "ema55": 176.318,
+        "ema8": 174.348,
+        "ema21": 174.735,
+        "ema55": 176.323,
         "trend": "BEARISH"
       },
-      "atr_pips": 38.6,
+      "atr_pips": 39.0,
       "levels": [
         {
           "name": "ceiling",
           "price": 188.0,
-          "dist_pips": -1378.5
+          "dist_pips": -1365.9
         },
         {
           "name": "floor",
           "price": 184.0,
-          "dist_pips": -978.5
+          "dist_pips": -965.9
         },
         {
           "name": "hard_floor",
           "price": 182.0,
-          "dist_pips": -778.5
+          "dist_pips": -765.9
         }
       ],
       "nearest": {
         "name": "hard_floor",
         "price": 182.0,
-        "dist_pips": -778.5
+        "dist_pips": -765.9
       },
-      "box_pos": -1.297,
+      "box_pos": -1.276,
       "regime": "CHOPPY",
       "gate": {
         "open": false,
@@ -531,7 +532,7 @@
       "desks": {
         "chartist": {
           "status": "hold",
-          "read": "4H bearish (8/21/55 stack), price above the 8-EMA; choppy. RSI 51.5. Daily bias agrees. Nearest level 182.0 (-778.5 pips). No trigger at a level yet."
+          "read": "4H bearish (8/21/55 stack), price above the 8-EMA; choppy. RSI 54.3. Daily bias agrees. Nearest level 182.0 (-765.9 pips). No trigger at a level yet."
         },
         "quant": {
           "status": "hold",
@@ -563,8 +564,8 @@
       ],
       "setup": {
         "trend": "up",
-        "ema8": 0.86703,
-        "dist_ema8_pips": 5.7,
+        "ema8": 0.86688,
+        "dist_ema8_pips": 0.2,
         "waiting": "Uptrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go long.",
         "plan": null
       },
@@ -580,68 +581,68 @@
       ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "21:51:31",
-      "updated_full": "Tue 15 Dec 2026 21:51 GST",
-      "price": 0.8676,
+      "updated": "22:12:01",
+      "updated_full": "Tue 15 Dec 2026 22:12 GST",
+      "price": 0.8669,
       "bias": "Bullish",
-      "confidence": 82,
-      "confidence_why": "4H and Daily agree, momentum with the trend",
-      "analysis": "USD/CHF is pushing up on the 4-hour, 82% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: ceiling (476.0 pips away). A soft dollar (-0.17% DXY) is a headwind to the read.",
+      "confidence": 89,
+      "confidence_why": "4H and Daily agree, momentum with the trend, volatility is expanding",
+      "analysis": "USD/CHF is pushing up on the 4-hour, 89% conviction. The Daily bias agrees. Volatility is expanding \u2014 the market's running. Nearest structure: ceiling (469.0 pips away). A soft dollar (-0.22% DXY) is a headwind to the read.",
       "watch": "Uptrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go long. (levels provisional \u2014 confirm on the chart)",
       "tf4": {
-        "ema8": 0.86703,
-        "ema21": 0.86412,
-        "ema55": 0.85767,
-        "rsi": 66.95569,
-        "atr": 0.00263,
+        "ema8": 0.86688,
+        "ema21": 0.86406,
+        "ema55": 0.85765,
+        "rsi": 64.07301,
+        "atr": 0.00269,
         "trend": "BULLISH"
       },
       "daily": {
-        "ema8": 0.85824,
-        "ema21": 0.84855,
-        "ema55": 0.83668,
+        "ema8": 0.85809,
+        "ema21": 0.84849,
+        "ema55": 0.83666,
         "trend": "BULLISH"
       },
-      "atr_pips": 26.3,
+      "atr_pips": 26.9,
       "levels": [
         {
           "name": "ceiling",
           "price": 0.82,
-          "dist_pips": 476.0
+          "dist_pips": 469.0
         },
         {
           "name": "floor",
           "price": 0.8,
-          "dist_pips": 676.0
+          "dist_pips": 669.0
         },
         {
           "name": "hard_floor",
           "price": 0.79,
-          "dist_pips": 776.0
+          "dist_pips": 769.0
         }
       ],
       "nearest": {
         "name": "ceiling",
         "price": 0.82,
-        "dist_pips": 476.0
+        "dist_pips": 469.0
       },
-      "box_pos": 2.587,
-      "regime": "CHOPPY",
+      "box_pos": 2.563,
+      "regime": "RUNNING",
       "gate": {
         "open": false,
         "trigger": false,
         "direction_aligned": true,
-        "regime_ok": false
+        "regime_ok": true
       },
       "verdict": "NO TRADE \u2014 PATIENCE",
       "desks": {
         "chartist": {
           "status": "hold",
-          "read": "4H bullish (8/21/55 stack), price above the 8-EMA; choppy. RSI 67.0. Daily bias agrees. Nearest level 0.82 (476.0 pips). No trigger at a level yet."
+          "read": "4H bullish (8/21/55 stack), price above the 8-EMA; running. RSI 64.1. Daily bias agrees. Nearest level 0.82 (469.0 pips). No trigger at a level yet."
         },
         "quant": {
           "status": "hold",
-          "read": "Volatility dead/coiling (4H ATR ~26 pips). No edge in a low-vol mid-range \u2014 size would be minimum."
+          "read": "Volatility expanding (4H ATR ~27 pips). No edge in a low-vol mid-range \u2014 size would be minimum."
         },
         "risk": {
           "status": "go",
@@ -669,20 +670,12 @@
       ],
       "setup": {
         "trend": "up",
-        "ema8": 1.44137,
-        "dist_ema8_pips": -7.7,
+        "ema8": 1.44126,
+        "dist_ema8_pips": -11.6,
         "waiting": "Uptrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go long.",
         "plan": null
       },
       "patterns": [
-        {
-          "name": "Spinning top",
-          "dir": "neutral",
-          "tier": "noise",
-          "at_level": false,
-          "with_trend": false,
-          "note": "A pattern with no level is just a candle. Ignore it."
-        },
         {
           "name": "Inside bar",
           "dir": "neutral",
@@ -694,52 +687,52 @@
       ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "21:51:33",
-      "updated_full": "Tue 15 Dec 2026 21:51 GST",
-      "price": 1.4406,
+      "updated": "22:12:03",
+      "updated_full": "Tue 15 Dec 2026 22:12 GST",
+      "price": 1.4401,
       "bias": "Bullish",
       "confidence": 89,
       "confidence_why": "4H and Daily agree, momentum with the trend, volatility is expanding",
-      "analysis": "USD/CAD is pushing up on the 4-hour, 89% conviction. The Daily bias agrees. Volatility is expanding \u2014 the market's running. Nearest structure: ceiling (106.0 pips away). A soft dollar (-0.17% DXY) is a headwind to the read.",
+      "analysis": "USD/CAD is pushing up on the 4-hour, 89% conviction. The Daily bias agrees. Volatility is expanding \u2014 the market's running. Nearest structure: ceiling (101.0 pips away). A soft dollar (-0.22% DXY) is a headwind to the read.",
       "watch": "Uptrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go long. (levels provisional \u2014 confirm on the chart)",
       "tf4": {
-        "ema8": 1.44137,
-        "ema21": 1.43884,
-        "ema55": 1.43362,
-        "rsi": 58.39888,
-        "atr": 0.00327,
+        "ema8": 1.44126,
+        "ema21": 1.4388,
+        "ema55": 1.4336,
+        "rsi": 56.99688,
+        "atr": 0.0033,
         "trend": "BULLISH"
       },
       "daily": {
-        "ema8": 1.43336,
-        "ema21": 1.42809,
-        "ema55": 1.41949,
+        "ema8": 1.43325,
+        "ema21": 1.42804,
+        "ema55": 1.41947,
         "trend": "BULLISH"
       },
-      "atr_pips": 32.7,
+      "atr_pips": 33.0,
       "levels": [
         {
           "name": "ceiling",
           "price": 1.43,
-          "dist_pips": 106.0
+          "dist_pips": 101.0
         },
         {
           "name": "floor",
           "price": 1.41,
-          "dist_pips": 306.0
+          "dist_pips": 301.0
         },
         {
           "name": "hard_floor",
           "price": 1.4,
-          "dist_pips": 406.0
+          "dist_pips": 401.0
         }
       ],
       "nearest": {
         "name": "ceiling",
         "price": 1.43,
-        "dist_pips": 106.0
+        "dist_pips": 101.0
       },
-      "box_pos": 1.353,
+      "box_pos": 1.337,
       "regime": "RUNNING",
       "gate": {
         "open": false,
@@ -751,7 +744,7 @@
       "desks": {
         "chartist": {
           "status": "hold",
-          "read": "4H bullish (8/21/55 stack), price under the 8-EMA; running. RSI 58.4. Daily bias agrees. Nearest level 1.43 (106.0 pips). No trigger at a level yet."
+          "read": "4H bullish (8/21/55 stack), price under the 8-EMA; running. RSI 57.0. Daily bias agrees. Nearest level 1.43 (101.0 pips). No trigger at a level yet."
         },
         "quant": {
           "status": "hold",
@@ -783,20 +776,12 @@
       ],
       "setup": {
         "trend": "down",
-        "ema8": 0.64575,
-        "dist_ema8_pips": -12.5,
+        "ema8": 0.64583,
+        "dist_ema8_pips": -10.3,
         "waiting": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short.",
         "plan": null
       },
       "patterns": [
-        {
-          "name": "Doji",
-          "dir": "neutral",
-          "tier": "noise",
-          "at_level": false,
-          "with_trend": false,
-          "note": "A pattern with no level is just a candle. Ignore it."
-        },
         {
           "name": "Inside bar",
           "dir": "neutral",
@@ -808,26 +793,26 @@
       ],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "21:51:35",
-      "updated_full": "Tue 15 Dec 2026 21:51 GST",
-      "price": 0.6445,
+      "updated": "22:12:05",
+      "updated_full": "Tue 15 Dec 2026 22:12 GST",
+      "price": 0.6448,
       "bias": "Bearish",
       "confidence": 82,
       "confidence_why": "4H and Daily agree, momentum with the trend",
-      "analysis": "AUD/USD is leaning down on the 4-hour, 82% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: hard floor (355.0 pips away). A soft dollar (-0.17% DXY) is a headwind to the read.",
+      "analysis": "AUD/USD is leaning down on the 4-hour, 82% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: hard floor (352.0 pips away). A soft dollar (-0.22% DXY) is a headwind to the read.",
       "watch": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short. (levels provisional \u2014 confirm on the chart)",
       "tf4": {
-        "ema8": 0.64575,
-        "ema21": 0.64916,
-        "ema55": 0.65452,
-        "rsi": 29.88225,
+        "ema8": 0.64583,
+        "ema21": 0.64919,
+        "ema55": 0.65453,
+        "rsi": 31.49403,
         "atr": 0.00201,
         "trend": "BEARISH"
       },
       "daily": {
-        "ema8": 0.65408,
-        "ema21": 0.66294,
-        "ema55": 0.67843,
+        "ema8": 0.65416,
+        "ema21": 0.66297,
+        "ema55": 0.67845,
         "trend": "BEARISH"
       },
       "atr_pips": 20.1,
@@ -835,25 +820,25 @@
         {
           "name": "ceiling",
           "price": 0.7,
-          "dist_pips": -555.0
+          "dist_pips": -552.0
         },
         {
           "name": "floor",
           "price": 0.69,
-          "dist_pips": -455.0
+          "dist_pips": -452.0
         },
         {
           "name": "hard_floor",
           "price": 0.68,
-          "dist_pips": -355.0
+          "dist_pips": -352.0
         }
       ],
       "nearest": {
         "name": "hard_floor",
         "price": 0.68,
-        "dist_pips": -355.0
+        "dist_pips": -352.0
       },
-      "box_pos": -1.775,
+      "box_pos": -1.76,
       "regime": "CHOPPY",
       "gate": {
         "open": false,
@@ -865,7 +850,7 @@
       "desks": {
         "chartist": {
           "status": "hold",
-          "read": "4H bearish (8/21/55 stack), price under the 8-EMA; choppy. RSI 29.9. Daily bias agrees. Nearest level 0.68 (-355.0 pips). No trigger at a level yet."
+          "read": "4H bearish (8/21/55 stack), price under the 8-EMA; choppy. RSI 31.5. Daily bias agrees. Nearest level 0.68 (-352.0 pips). No trigger at a level yet."
         },
         "quant": {
           "status": "hold",
@@ -897,34 +882,34 @@
       ],
       "setup": {
         "trend": "down",
-        "ema8": 76.97,
-        "dist_ema8_pips": -1.1,
+        "ema8": 76.99,
+        "dist_ema8_pips": -1.0,
         "waiting": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short.",
         "plan": null
       },
       "patterns": [],
       "strategy": null,
       "timeframe": "4H entry \u00b7 Daily bias",
-      "updated": "21:51:37",
-      "updated_full": "Tue 15 Dec 2026 21:51 GST",
-      "price": 75.91,
+      "updated": "22:12:08",
+      "updated_full": "Tue 15 Dec 2026 22:12 GST",
+      "price": 75.96,
       "bias": "Bearish",
       "confidence": 82,
       "confidence_why": "4H and Daily agree, momentum with the trend",
-      "analysis": "US Oil \u00b7 WTI is leaning down on the 4-hour, 82% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: ceiling (0.9 pts away).",
+      "analysis": "US Oil \u00b7 WTI is leaning down on the 4-hour, 82% conviction. The Daily bias agrees. Volatility is quiet \u2014 coiled and choppy. Nearest structure: ceiling (1.0 pts away).",
       "watch": "Downtrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go short. (levels provisional \u2014 confirm on the chart)",
       "tf4": {
-        "ema8": 76.97,
-        "ema21": 78.17,
+        "ema8": 76.99,
+        "ema21": 78.18,
         "ema55": 80.35,
-        "rsi": 26.81,
+        "rsi": 27.02,
         "atr": 0.97,
         "trend": "BEARISH"
       },
       "daily": {
-        "ema8": 79.61,
+        "ema8": 79.63,
         "ema21": 82.92,
-        "ema55": 87.1,
+        "ema55": 87.11,
         "trend": "BEARISH"
       },
       "atr_pips": 1.0,
@@ -932,25 +917,25 @@
         {
           "name": "ceiling",
           "price": 75.0,
-          "dist_pips": 0.9
+          "dist_pips": 1.0
         },
         {
           "name": "floor",
           "price": 70.0,
-          "dist_pips": 5.9
+          "dist_pips": 6.0
         },
         {
           "name": "hard_floor",
           "price": 68.0,
-          "dist_pips": 7.9
+          "dist_pips": 8.0
         }
       ],
       "nearest": {
         "name": "ceiling",
         "price": 75.0,
-        "dist_pips": 0.9
+        "dist_pips": 1.0
       },
-      "box_pos": 0.989,
+      "box_pos": 0.995,
       "regime": "CHOPPY",
       "gate": {
         "open": false,
@@ -962,7 +947,7 @@
       "desks": {
         "chartist": {
           "status": "hold",
-          "read": "4H bearish (8/21/55 stack), price under the 8-EMA; choppy. RSI 26.8. Daily bias agrees. Nearest level 75.0 (0.9 pts). No trigger at a level yet."
+          "read": "4H bearish (8/21/55 stack), price under the 8-EMA; choppy. RSI 27.0. Daily bias agrees. Nearest level 75.0 (1.0 pts). No trigger at a level yet."
         },
         "quant": {
           "status": "hold",
@@ -985,16 +970,16 @@
       "key": "gbpusd",
       "market": "GBP/USD",
       "unit": "pips",
-      "confidence": 94,
+      "confidence": 89,
       "bias": "Bearish",
       "provisional": true,
       "tier": "live",
       "dir": "short",
-      "entry": 1.2851,
-      "stop": 1.28921,
-      "target1": 1.28099,
+      "entry": 1.2864,
+      "stop": 1.29064,
+      "target1": 1.28216,
       "rr": 1.0,
-      "risk_pips": 41.1,
+      "risk_pips": 42.4,
       "then": "trail the rest with the 3xATR chandelier",
       "note": "A+ \u2014 Triple-EMA fired, timeframes aligned, market running."
     },
@@ -1007,16 +992,16 @@
       "provisional": true,
       "tier": "watch",
       "dir": "long",
-      "entry": 161.778,
-      "stop": 161.355,
-      "target1": 162.201,
+      "entry": 161.77,
+      "stop": 161.343,
+      "target1": 162.197,
       "rr": 1.0,
-      "risk_pips": 42.3,
+      "risk_pips": 42.7,
       "note": "Pullback touched, but regime choppy \u2014 wait for confluence."
     },
     {
-      "key": "usdcad",
-      "market": "USD/CAD",
+      "key": "usdchf",
+      "market": "USD/CHF",
       "unit": "pips",
       "confidence": 89,
       "bias": "Bullish",
@@ -1026,10 +1011,10 @@
       "note": "Uptrend intact (4H + Daily) \u2014 waiting for a pullback to the 8-EMA to go long."
     },
     {
-      "key": "usdchf",
-      "market": "USD/CHF",
+      "key": "usdcad",
+      "market": "USD/CAD",
       "unit": "pips",
-      "confidence": 82,
+      "confidence": 89,
       "bias": "Bullish",
       "provisional": true,
       "tier": "forming",
@@ -1062,7 +1047,7 @@
       "key": "eurusd",
       "market": "EUR/USD",
       "unit": "pips",
-      "confidence": 67,
+      "confidence": 79,
       "bias": "Bearish",
       "provisional": false,
       "tier": "forming",
@@ -1094,41 +1079,41 @@
     }
   ],
   "context": {
-    "updated_full": "Tue 15 Dec 2026 21:51 GST",
+    "updated_full": "Tue 15 Dec 2026 22:11 GST",
     "gauges": {
       "dxy": {
         "name": "US Dollar Index (DXY)",
         "symbol": "DX-Y.NYB",
-        "value": 105.74,
-        "chg": -0.18,
-        "chg_pct": -0.17,
+        "value": 105.69,
+        "chg": -0.23,
+        "chg_pct": -0.22,
         "month_dir": "up",
         "unit": ""
       },
       "ust10": {
         "name": "US 10-year yield",
         "symbol": "^TNX",
-        "value": 4.84,
-        "chg": -0.02,
-        "chg_pct": -0.41,
+        "value": 4.83,
+        "chg": -0.03,
+        "chg_pct": -0.58,
         "month_dir": "down",
         "unit": "%"
       },
       "oil": {
         "name": "Oil (WTI)",
         "symbol": "CL=F",
-        "value": 75.97,
-        "chg": -1.55,
-        "chg_pct": -2.0,
+        "value": 75.98,
+        "chg": -1.54,
+        "chg_pct": -1.99,
         "month_dir": "down",
         "unit": ""
       },
       "vix": {
         "name": "Volatility (VIX)",
         "symbol": "^VIX",
-        "value": 25.34,
-        "chg": 0.73,
-        "chg_pct": 2.97,
+        "value": 25.35,
+        "chg": 0.74,
+        "chg_pct": 3.01,
         "month_dir": "down",
         "unit": ""
       }
@@ -1141,7 +1126,7 @@
         "ccy": "CAD",
         "impact": "Medium",
         "when_gst": "Tue 23:20",
-        "mins_to": 88,
+        "mins_to": 68,
         "forecast": "",
         "previous": ""
       },
@@ -1150,7 +1135,7 @@
         "ccy": "GBP",
         "impact": "High",
         "when_gst": "Wed 11:00",
-        "mins_to": 788,
+        "mins_to": 768,
         "forecast": "3.7%",
         "previous": "3.6%"
       },
@@ -1159,7 +1144,7 @@
         "ccy": "EUR",
         "impact": "Medium",
         "when_gst": "Wed 12:15",
-        "mins_to": 863,
+        "mins_to": 843,
         "forecast": "47.9",
         "previous": "47.9"
       },
@@ -1168,7 +1153,7 @@
         "ccy": "EUR",
         "impact": "Medium",
         "when_gst": "Wed 12:15",
-        "mins_to": 863,
+        "mins_to": 843,
         "forecast": "48.1",
         "previous": "46.6"
       },
@@ -1177,7 +1162,7 @@
         "ccy": "EUR",
         "impact": "Medium",
         "when_gst": "Wed 12:30",
-        "mins_to": 878,
+        "mins_to": 858,
         "forecast": "54.8",
         "previous": "55.0"
       },
@@ -1186,7 +1171,7 @@
         "ccy": "EUR",
         "impact": "Medium",
         "when_gst": "Wed 12:30",
-        "mins_to": 878,
+        "mins_to": 858,
         "forecast": "54.6",
         "previous": "54.0"
       },
@@ -1195,7 +1180,7 @@
         "ccy": "GBP",
         "impact": "Medium",
         "when_gst": "Wed 13:30",
-        "mins_to": 938,
+        "mins_to": 918,
         "forecast": "52.9",
         "previous": "52.7"
       },
@@ -1204,7 +1189,7 @@
         "ccy": "GBP",
         "impact": "Medium",
         "when_gst": "Wed 13:30",
-        "mins_to": 938,
+        "mins_to": 918,
         "forecast": "53.0",
         "previous": "52.0"
       }
@@ -1291,7 +1276,7 @@
         "market": "USD/JPY"
       }
     ],
-    "updated_full": "Tue 15 Dec 2026 21:51 GST",
+    "updated_full": "Tue 15 Dec 2026 22:12 GST",
     "sources": "ForexFactory calendar \u00b7 Yahoo Finance headlines (free feeds)"
   }
 }
